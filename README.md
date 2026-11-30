@@ -45,7 +45,7 @@ me.greet()
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=LosteN-dev&theme=dracula&no-frame=true&margin-w=15&column=7&row=1" alt="trophies"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LosteN-dev&layout=compact&theme=dracula&hide_border=true" alt="top langs"/>
 </p>
 
 ### 🐍 Contribution Snake
