@@ -57,3 +57,7 @@ me.greet()
 <p align="center">
   Made with 🐍 and ❤️ by <b>LosteN-dev</b>
 </p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=3776AB&center=true&vCenter=true&width=435&lines=LosteN-dev+🐍;from+Russia+🌴;code+->+deploy+->+repeat;Life+is+short,+use+Python!" alt="Typing" />
+</p>
