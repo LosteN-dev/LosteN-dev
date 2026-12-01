@@ -13,16 +13,21 @@ me = Developer()
 me.greet()
 ```
 
-### 🔭 About me
+### About me
 
-- 🐍 I'm currently working on **Python projects**
-- 🌱 I'm currently learning **Django, FastAPI and DevOps**
-- 👯 I'm looking to collaborate on **Open Source Python projects**
-- 💬 Ask me about **Python, automation, and code**
-- 📫 How to reach me: **LosteN-dev**
-- ⚡ Fun fact: **Life is short, use Python!**
+- I'm currently working on **Python projects**
+  
+- I'm currently learning **Django, FastAPI and DevOps**
+  
+- I'm looking to collaborate on **Open Source Python projects**
+  
+- Ask me about **Python, automation, and code**
+  
+- How to reach me: **LosteN-dev**
+  
+- Fact: **Life is short, use Python!**
 
-### 🛠️ Languages & Tools
+### Languages & Tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -33,7 +38,7 @@ me.greet()
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 </p>
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=LosteN-dev&label=Profile+Views&color=blue&style=for-the-badge" alt="views"/>
@@ -48,7 +53,7 @@ me.greet()
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LosteN-dev&layout=compact&theme=dracula&hide_border=true" alt="top langs"/>
 </p>
 
-### 🐍 Contribution Snake
+### Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/LosteN-dev/LosteN-dev/output/github-contribution-grid-snake.svg" alt="snake"/>
